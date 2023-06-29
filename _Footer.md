@@ -1,1 +1,1 @@
-created by @woosung1223 @jaehee329 @aak2075 @nlom0218 @yeopto @woo-jk @MoonJeWoong
+created by @[woosung1223](http://www.github.com/woosung1223) @jaehee329 @aak2075 @nlom0218 @yeopto @woo-jk @MoonJeWoong
