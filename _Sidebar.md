@@ -3,7 +3,7 @@
 # [Home](https://github.com/woowacourse-teams/2023-mos/wiki)
 - [하루스터디 팀원 소개](https://github.com/woowacourse-teams/2023-haru-study/wiki/%ED%95%98%EB%A3%A8%EC%8A%A4%ED%84%B0%EB%94%94-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [하루스터디 그라운드 룰](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [하루스터디 유저 시나리오]()
+- [하루스터디 유저 시나리오](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EC%9C%A0%EC%A0%80-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 # 팀 개발문서
 - [[BE]개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C%EB%AC%B8%EC%84%9C)
 - [[FE]개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
