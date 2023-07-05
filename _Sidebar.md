@@ -10,7 +10,7 @@
 # 기술 스택
 - [[FE]styled-components]()
 # 명세서
-- [MVP 기능 명세서]()
+- [MVP 기능 명세서](https://github.com/woowacourse-teams/2023-haru-study/wiki/MVP-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 # 회의록
 - [킥 오프 회의](https://github.com/woowacourse-teams/2023-mos/wiki/%ED%82%A5-%EC%98%A4%ED%94%84-%ED%9A%8C%EC%9D%98)
 - [2023-06-29 회의](https://github.com/woowacourse-teams/2023-mos/wiki/2023-06-29-%ED%9A%8C%EC%9D%98)
