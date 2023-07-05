@@ -16,3 +16,4 @@
 - [2023-06-29 회의](https://github.com/woowacourse-teams/2023-mos/wiki/2023-06-29-%ED%9A%8C%EC%9D%98)
 - [2023-06-30 회의](https://github.com/woowacourse-teams/2023-haru-study/wiki/2023-06-30-%ED%9A%8C%EC%9D%98)
 - [2023-07-03 회의](https://github.com/woowacourse-teams/2023-haru-study/wiki/2023-07-03-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2023-07-04 회의](https://github.com/woowacourse-teams/2023-haru-study/wiki/2023-07-04-%ED%9A%8C%EC%9D%98)
