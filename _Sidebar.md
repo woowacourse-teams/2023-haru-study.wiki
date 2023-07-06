@@ -10,6 +10,7 @@
 - [[FE]개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 # 기술 스택
 - [[FE]스타일링 방법 선택 및 이유](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%B0%A9%EB%B2%95-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
+- [[BE]기술 스택 선택 및 이유](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BBE%5D-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 # 명세서
 - [MVP 기능 명세서](https://github.com/woowacourse-teams/2023-haru-study/wiki/MVP-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 # 회의록
