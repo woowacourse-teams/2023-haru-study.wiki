@@ -1,4 +1,4 @@
-KPT회고를 통한 Action items Stack입니다.
+KPT회고를 통한 Action item Stack입니다.
 
 ---
 
