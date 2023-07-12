@@ -4,7 +4,7 @@
 |production|배포 브랜치|- 삭제하지 않는다. <br> - 사용자에게 배포될 버전을 관리한다. <br> - main이 머지될 브랜치이다.|
 |hotfix|버그 수정 브랜치|- 배포된 버전에서 발생한 버그를 담당한다. <br> - production, main으로 양방향 머지된다.|
 |main|개발 브랜치|- feature 브랜치가 머지될 브랜치이다.|
-|feature|기능 구현 브랜치|- 브랜치 이름은 feature/{이슈번호}-{기능이름}으로 한다. <br> ex. feature/123-pagination|
+|feature|기능 구현 브랜치|- 브랜치 이름은 {분야}/feature/{이슈번호}-{기능이름}으로 한다. <br> ex. fe/feature/123-pagination|
 
 ### 브랜치 전략
 - hotfix 브랜치는 수정이 완료되면, production과 main 브랜치에 양방향 머지된다.
