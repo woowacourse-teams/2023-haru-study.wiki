@@ -6,11 +6,13 @@
 |main|개발 브랜치|- 삭제하지 않는다. <br> - feature 브랜치가 머지될 브랜치이다.|
 |feature|기능 구현 브랜치|- 브랜치 이름은 {분야}/feature/{이슈번호}-{기능이름}으로 한다. <br> ex. fe/feature/123-pagination|
 
-### Merge 전략
+### Merge 규칙
 - 모든 Merge는 `Squash and Merge`로 한다.
 
+## Pull Request 규칙
+- 모든 Pull Request명은 이슈명과 동일하게 한다.
 
-### 커밋 메세지
+### 커밋 메세지 규칙
 - 커밋 메세지는 Angular JS 컨벤션을 따른다.
 - [Angular JS Commit Convention](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
 
