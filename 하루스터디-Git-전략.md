@@ -13,3 +13,9 @@
 ### Merge 전략
 - `feature -> main` Merge는 squash and merge 전략을 사용한다.
 - `main -> production` Merge는 merge 전략을 사용한다.
+
+
+### 커밋 메세지 전략
+- 커밋 메세지는 Angular JS 컨벤션을 따른다.
+- [Angular JS Commit Convention](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
+
