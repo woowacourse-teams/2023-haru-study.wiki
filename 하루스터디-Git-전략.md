@@ -9,7 +9,7 @@
 ### Merge 규칙
 - 모든 Merge는 `Squash and Merge`로 한다.
 
-## Pull Request 규칙
+### Pull Request 규칙
 - 모든 Pull Request명은 이슈명과 동일하게 한다.
 
 ### 커밋 메세지 규칙
