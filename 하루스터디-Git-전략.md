@@ -7,8 +7,7 @@
 |feature|기능 구현 브랜치|- 브랜치 이름은 {분야}/feature/{이슈번호}-{기능이름}으로 한다. <br> ex. fe/feature/123-pagination|
 
 ### Merge 전략
-- `feature -> main` Merge는 squash and merge 전략을 사용한다.
-- `main -> production` Merge는 merge 전략을 사용한다.
+- 모든 Merge는 `Squash and Merge`로 한다.
 
 
 ### 커밋 메세지
