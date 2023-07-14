@@ -7,7 +7,8 @@
 - [하루스터디 Action Item Stack](https://github.com/woowacourse-teams/2023-haru-study/wiki/Action-Item-Stack)
 # 팀 개발문서
 - [[BE]개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C%EB%AC%B8%EC%84%9C)
-- [[BE]백엔드 기능 목록](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+- [[BE]백엔드 기능 목록(2차 스프린트)](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D(2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+
 - [[FE]개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 - [하루스터디 Git 전략](https://github.com/woowacourse-teams/2023-haru-study/wiki/%ED%95%98%EB%A3%A8%EC%8A%A4%ED%84%B0%EB%94%94-Git-%EC%A0%84%EB%9E%B5)
 # 기술 스택
