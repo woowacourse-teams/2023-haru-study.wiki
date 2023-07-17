@@ -28,3 +28,6 @@
 - [2023-07-07 회의](https://github.com/woowacourse-teams/2023-haru-study/wiki/2023%E2%80%9007%E2%80%9007-%ED%9A%8C%EC%9D%98)
 - [2023-07-10 회의](https://github.com/woowacourse-teams/2023-haru-study/wiki/2023-07-10-%ED%9A%8C%EC%9D%98)
 - [2023-07-13 회의](https://github.com/woowacourse-teams/2023-haru-study/wiki/2023-07-13-%ED%9A%8C%EC%9D%98)
+
+# 트러블 슈팅
+- [Nginx 루트 경로 권한 이슈] ()
