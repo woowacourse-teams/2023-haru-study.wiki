@@ -5,6 +5,8 @@
 - [하루스터디 그라운드 룰](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [하루스터디 유저 시나리오](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EC%9C%A0%EC%A0%80-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [하루스터디 Action Item Stack](https://github.com/woowacourse-teams/2023-haru-study/wiki/Action-Item-Stack)
+# 팀 블로그
+- [팀 블로그](https://haru-study.github.io/)
 # 팀 개발문서
 - [[BE]개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C%EB%AC%B8%EC%84%9C)
 - [[BE]기능 목록(2차 스프린트)](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D(2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8))
