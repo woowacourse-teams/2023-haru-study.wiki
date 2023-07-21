@@ -16,7 +16,7 @@
   - compact Number Format Support
   - etc
 
-## **스프링 부트(3.1.x)**
+## **스프링 부트(3.1.1)**
 
 ### 선정 이유
 - **Java 17 호환성**
