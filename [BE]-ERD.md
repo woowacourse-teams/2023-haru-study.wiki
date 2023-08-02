@@ -46,7 +46,6 @@ Ref fk_pariticpant_code_to_pomodoro_room: participant_code.pomodoro_room_id - po
 Ref fk_pomodoro_progress_to_member: pomodoro_progress.member_id > member.id
 Ref fk_pomodoro_progress_to_pomodoro: pomodoro_progress.pomodoro_room_id > pomodoro_room.id
 
-
 Ref fk_pomodoro_progress_to_pomodoro_content: pomodoro_progress.id < pomodoro_content.pomodoro_progress_id
 
 ```
