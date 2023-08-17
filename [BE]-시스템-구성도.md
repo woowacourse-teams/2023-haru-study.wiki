@@ -1,1 +1,1 @@
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/64c3b5af-1962-4ba9-92a1-66413292dbb9/Untitled.png)
+<img width="867" alt="system" src="https://github.com/woowacourse-teams/2023-haru-study/assets/77962265/cbc09ba0-7469-4b85-bdc7-fbb5bc588a0d">
