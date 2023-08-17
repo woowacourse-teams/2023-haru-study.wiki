@@ -8,6 +8,7 @@
 # 팀 블로그
 - [팀 블로그](https://haru-study.github.io/)
 # 팀 개발문서
+- [[BE]시스템 구성도](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BBE%5D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1%EB%8F%84)
 - [[BE]개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C%EB%AC%B8%EC%84%9C)
 - [[BE]기능 목록(2차 스프린트)](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D(2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8))
 - [[BE]ERD](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BBE%5D-ERD)
