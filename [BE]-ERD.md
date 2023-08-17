@@ -3,6 +3,7 @@
 [issue 75](https://github.com/woowacourse-teams/2023-haru-study/issues/75)  
 [issue 328](https://github.com/woowacourse-teams/2023-haru-study/issues/328)
 [issue 387](https://github.com/woowacourse-teams/2023-haru-study/issues/387)
+
 ```sql
 // Use DBML to define your database structure
 // Docs: https://dbml.dbdiagram.io/docs
