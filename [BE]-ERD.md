@@ -1,6 +1,6 @@
 <img width="795" alt="image" src="https://github.com/woowacourse-teams/2023-haru-study/assets/77962265/e17e14a0-f92c-4097-bbdc-1bb86bbd4a3a">
 
-[issue 75](https://github.com/woowacourse-teams/2023-haru-study/issues/75)
+[issue 75](https://github.com/woowacourse-teams/2023-haru-study/issues/75)  
 [issue 328](https://github.com/woowacourse-teams/2023-haru-study/issues/328)
 ```sql
 // Use DBML to define your database structure
