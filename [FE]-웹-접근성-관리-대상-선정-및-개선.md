@@ -29,16 +29,67 @@
 
 <img width="491" alt="스크린샷 2023-09-01 오전 11 46 15" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/04027c96-0949-45d8-aff5-c787b3074861">
 
-![출처 - 2022년 웹 접근성 실태조사](https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99873&bcIdx=25363&parentSeq=25363)
+[출처 - 2022년 웹 접근성 실태조사](https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99873&bcIdx=25363&parentSeq=25363)
 
 위의 자료의 토대로 준수률이 낮은 웹 접근성 요소를 선정하였습니다. 해당 요소는 다음과 같습니다.
 
 1. 적절한 대체 텍스트 제공
-2. 텍스 콘텐츠의 명도 대비
+2. 텍스트 콘텐츠의 명도 대비
 3. 키보드 사용 보장
-4. 제목 제공
+4. 레이블 제공
 5. 오류 정정
 
 ## 웹 접근성 개선 내용
 
+### 1) 텍스트 콘텐츠의 명도 대비
+
+### 2) 레이블 제공
+
+하루 스터디에서는 다음과 같은 컴포넌트에서 레이블을 제공하고 있습니다.
+
+Input
+
+<img width="1088" alt="스크린샷 2023-09-01 오후 12 04 02" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/524b17c1-a0c4-468f-8e89-25a1cf1690a7">
+
+Select
+
+<img width="743" alt="스크린샷 2023-09-01 오후 12 04 08" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/c84e6052-69bd-4eb1-83fc-136e1ac14b94">
+
+
+QuestionTextarea
+
+<img width="1042" alt="스크린샷 2023-09-01 오후 12 04 13" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/865087c4-3f5d-424d-bb54-254537daae6b">
+
+
+### 3) 오류 정정
+
+하루 스터디에서는 다음과 같은 상황에서 오류를 정정할 수 있도록 안내 메시지를 제공하고 있습니다.
+
+1. 스터디 이름이 10글자 이상일 때
+2. 닉네임이 10글자 이상일 때
+
+<img width="657" alt="스크린샷 2023-09-01 오후 12 06 22" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/035be5cb-e8c8-44d0-b68f-37e44e101b96">
+
+<img width="643" alt="스크린샷 2023-09-01 오후 12 06 01" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/c8f042a3-9b5c-47f4-a898-a57fa88ae340">
+
 ## 웹 접근성 개선 계획
+
+### 1) 적절한 대체 텍스트 제공
+
+현재 하루 스터디의 서비스에는 랜딩 페이지에서만 이미지가 사용되고 있습니다. 하지만 해당 이미지는 히어로 이미지로 특별한 내용을 담고 있지 않는 이미지입니다. 하지만 추후 랜딩 페이지에 하루 스터디의 서비스를 소개하는 이미지를 추가할 예정입니다.(다음 사진 참고)
+
+![메인 페이지](https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/0ce80e35-1a31-4692-af3a-e89bc85ca548)
+
+추가된 이미지에는 alt 속성을 추가하여 이미지가 어떤 내용을 가지고 있는지 제공할 계획입니다.
+
+
+### 2) 키보드 사용 보장
+
+현재 하루 스터디에서는 다음과 같은 플로우에서만 키보드 사용을 보장하고 있습니다.
+
+1. 스터디 목표 작성
+2. 스터디 진행
+3. 스터디 회고 작성
+
+우선적으로 가장 핵심이 되는 기능에서 키보드만을 사용하여 서비스를 이용할 수 있게 구현하였습니다. 추후엔 스터디 기록 페이지, 참여 페이지, 개설 페이지 순으로 키보드 사용 보장을 확장 할 계획입니다.
+
