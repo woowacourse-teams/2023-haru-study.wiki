@@ -43,6 +43,15 @@
 
 ### 1) 텍스트 콘텐츠의 명도 대비
 
+스터디 목표 작성, 진행, 회고 작성 콘텐츠의 Sidebar에서 웹 접근성에 준수(WCAG AA 기준)하는 명도를 확인할 수 있습니다. Sidebar에서의 텍스트의 크기는 모두 24px이상으로 `Large Text`에 해당합니다.
+
+<img width="736" alt="스크린샷 2023-09-01 오후 1 11 43" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/31de52fa-43e2-403a-874e-0d00d4ffc529">
+
+<img width="727" alt="스크린샷 2023-09-01 오후 1 12 06" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/1db2a153-cfd2-40a6-a45f-cf614e133b62">
+
+<img width="731" alt="스크린샷 2023-09-01 오후 1 11 55" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/a78da6c5-bd48-4f37-a59a-a1f94afb2bdc">
+
+
 ### 2) 레이블 제공
 
 하루 스터디에서는 다음과 같은 컴포넌트에서 레이블을 제공하고 있습니다.
