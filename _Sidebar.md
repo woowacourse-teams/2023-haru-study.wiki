@@ -14,6 +14,7 @@
 - [[BE]ERD](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BBE%5D-ERD)
 - [[FE]개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 - [하루스터디 Git 전략](https://github.com/woowacourse-teams/2023-haru-study/wiki/%ED%95%98%EB%A3%A8%EC%8A%A4%ED%84%B0%EB%94%94-Git-%EC%A0%84%EB%9E%B5)
+- [[FE] 웹 접근성 관리 대상 선정 및 개선](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BFE%5D-%EC%9B%B9-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B4%80%EB%A6%AC-%EB%8C%80%EC%83%81-%EC%84%A0%EC%A0%95-%EB%B0%8F-%EA%B0%9C%EC%84%A0)
 # 기술 스택
 - [[FE]스타일링 방법 선택 및 이유](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%B0%A9%EB%B2%95-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
 - [[BE]기술 스택 선택 및 이유](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BBE%5D-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
