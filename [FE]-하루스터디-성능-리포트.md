@@ -43,7 +43,8 @@
 
 1. 랜딩 페이지
 
-<img width="636" alt="스크린샷 2023-09-07 오후 1 34 40" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/7a68669f-5b56-4f2f-830c-63bdabfbcf4f">
+<img width="682" alt="스크린샷 2023-09-07 오후 2 37 25" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/06dd4715-2b8d-4f9f-b3c5-c0747e480594">
+
 
 <img width="1448" alt="스크린샷 2023-09-07 오후 1 16 56" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/18b61113-c34a-49b2-a48f-6281261ef448">
 
