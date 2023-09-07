@@ -55,6 +55,8 @@
 
 <img width="923" alt="스크린샷 2023-09-07 오후 2 17 20" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/918c99fc-a348-4a29-90ec-71156b9bad7a">
 
+참고. 현재 성능 테스트에 사용된 이미지는 레벨4에서 다른 이미지로 대체될 예정
+
 ### 개선 포인트 찾기
 
 1. 페이지에 필요한 번들만 불러온다.(Code Splitting)
