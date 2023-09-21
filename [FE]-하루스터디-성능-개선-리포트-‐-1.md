@@ -87,6 +87,42 @@ const Image = ({ webpUrl, originUrl, alt }: Props) => {
 };
 ```
 
+<br/>
 
+## 3. 폰트 최적화
+
+### 3-1. 폰트 확장자 변경
+
+기존 `oft` 확장자에서 `woff`, `woff2` 확장자로 변경하여 폰트 크기 최소화
+
+`기존`
+
+<img width="798" alt="font origin size" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/0629a5ff-a6d0-4cf0-aa26-fa6ba208b622">
+
+`변경`
+
+<img width="797" alt="font size down" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/a08fbc93-1a2a-482f-ba0d-25137cb528c7">
+
+### 3-2. 폰트 preload 적용
+
+번들 이후에 불러오는 폰트를 미리 불러와 폰트가 뒤늦게 적용되는 문제를 개선
+
+```html
+  <head>
+    // ...
+    <link href="/fonts/Pretendard-Light.woff2" rel="preload" as="font" type="font/woff2" crossorigin />
+    <link href="/fonts/Pretendard-Medium.woff2" rel="preload" as="font" type="font/woff2" crossorigin />
+    <link href="/fonts/Pretendard-Bold.woff2" rel="preload" as="font" type="font/woff2" crossorigin />
+    <title>하루스터디</title>
+  </head>
+```
+
+`개선 전`
+
+<img width="1212" alt="font not preload" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/9ebb5cde-7b3b-4201-818e-1b4bba2a5513">
+
+`개선 후`
+
+<img width="1221" alt="font preload" src="https://github.com/woowacourse-teams/2023-haru-study/assets/57981252/66e77e6c-9d7b-45ae-8e35-9f297e12a84a">
 
 
