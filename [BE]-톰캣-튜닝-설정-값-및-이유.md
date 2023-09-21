@@ -1,6 +1,7 @@
 ## threads max
 
 - 200 (기본)
+
 ## max connections
 
 - 8192(기본)
