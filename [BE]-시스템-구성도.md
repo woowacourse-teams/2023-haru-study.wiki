@@ -1,1 +1,1 @@
-<img width="867" alt="system" src="https://github.com/woowacourse-teams/2023-haru-study/assets/77962265/cbc09ba0-7469-4b85-bdc7-fbb5bc588a0d">
+<img width="867" alt="image" src="https://github.com/woowacourse-teams/2023-haru-study/assets/77962265/8997ba23-403e-4b26-bb1d-e1a801c29ff6">
