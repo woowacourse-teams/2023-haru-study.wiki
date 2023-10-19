@@ -16,6 +16,7 @@
 - [[BE] 기능 목록(2차 스프린트)](https://github.com/woowacourse-teams/2023-haru-study/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D(2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8))
 - [[BE] ERD](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BBE%5D-ERD)
 - [[BE] 톰캣 튜닝 설정 값 및 이유](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BBE%5D-%ED%86%B0%EC%BA%A3-%ED%8A%9C%EB%8B%9D-%EC%84%A4%EC%A0%95-%EA%B0%92-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
+- [[BE] DB 커넥션 풀 max‐pool‐size 튜닝 설정 값 및 이유](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BBE%5D-DB-%EC%BB%A4%EB%84%A5%EC%85%98-%ED%92%80-max%E2%80%90pool%E2%80%90size-%ED%8A%9C%EB%8B%9D-%EC%84%A4%EC%A0%95-%EA%B0%92-%EB%B0%8F-%EC%9D%B4%EC%9C%A0#%EB%B0%B0%EA%B2%BD)
 ## FE
 - [[FE] 개발문서](https://github.com/woowacourse-teams/2023-haru-study/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 - [[FE] 웹 접근성 관리 대상 선정 및 개선](https://github.com/woowacourse-teams/2023-haru-study/wiki/%5BFE%5D-%EC%9B%B9-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B4%80%EB%A6%AC-%EB%8C%80%EC%83%81-%EC%84%A0%EC%A0%95-%EB%B0%8F-%EA%B0%9C%EC%84%A0)
